@@ -22,7 +22,7 @@ pdf_url: https://openaccess.thecvf.com/content/WACV2024/papers/Hwang_Booster-SHO
 summary: "A Homography Attention Module selects channels and spatial regions per homography plane, boosting end-to-end multiview pedestrian detection to state-of-the-art MODA on Wildtrack and MultiviewX."
 
 authors:
-  - name: Jinwoo Hwang
+  - name: Jin Woo Hwang
     url: https://scholar.google.com/citations?user=JQSj-loAAAAJ&hl=en
     affil: [1]
     equal: true
@@ -32,7 +32,7 @@ authors:
     affil: [2]
 
 equal_contribution: true
-equal_contribution_text: "Work performed while Jinwoo Hwang was at Deeping Source Inc."
+equal_contribution_text: "Work performed while Jin Woo Hwang was at Deeping Source Inc."
 
 affiliations:
   - "Seoul National University"

@@ -17,7 +17,7 @@ layout: default
       {% if page.authors %}
       <p class="pp-authors">
         {%- for a in page.authors %}
-        <span class="pp-author{% if a.name contains 'Jinwoo Hwang' %} is-me{% endif %}">
+        <span class="pp-author{% if a.name contains 'Jin Woo Hwang' %} is-me{% endif %}">
           {%- if a.url %}<a href="{{ a.url }}"{% if a.url contains 'http' %} rel="noopener"{% endif %}>{% endif %}{{ a.name }}{% if a.url %}</a>{% endif %}{% if a.affil or a.equal %}<sup>{{ a.affil | join: ',' }}{% if a.equal %}*{% endif %}</sup>{% endif -%}
         </span>{% unless forloop.last %}<span class="pp-author-sep" aria-hidden="true">,</span>{% endunless %}
         {%- endfor %}

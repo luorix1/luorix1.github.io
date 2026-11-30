@@ -134,7 +134,7 @@ redirect_from:
     <li>
       <span class="cv-list__when">Jun – Dec 2024</span>
       <span class="cv-list__what">
-        <strong>Computer Vision Lab, Seoul National University</strong> · Research Intern
+        <strong>Computer Vision Lab, Seoul National University</strong> · Research Intern, Advisor: Prof. Kyungmoo Lee
         <ul class="resume-bullets">
           <li>Developed a visual SLAM system for omnidirectional cameras and proposed a pose-estimation solution for sparse images.</li>
         </ul>

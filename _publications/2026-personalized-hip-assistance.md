@@ -28,7 +28,7 @@ authors:
     affil: [1]
   - name: Seo Jung Yun
     affil: [2]
-  - name: Jinwoo Hwang
+  - name: Jin Woo Hwang
     url: /
     affil: [3]
   - name: Yujin Kwon

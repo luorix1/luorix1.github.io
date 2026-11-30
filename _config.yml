@@ -11,9 +11,9 @@
 livereload_port          : 35729
 
 locale                   : "en-US"
-title                    : "Jinwoo Hwang"
+title                    : "Jin Woo Hwang"
 title_separator          : "-"
-name                     : &name "Jinwoo Hwang"
+name                     : &name "Jin Woo Hwang"
 description              : &description "Understanding human mobility and enhancing it with simulation-assisted methods"
 url                      : https://luorix1.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"

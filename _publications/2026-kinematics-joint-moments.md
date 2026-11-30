@@ -18,7 +18,7 @@ pdf_url: https://arxiv.org/pdf/2610.09150
 summary: "Joint angles and angular velocities serve as a shared intermediate representation, decoupling wearable sensing hardware from downstream biological joint moment estimation."
 
 authors:
-  - name: Jinwoo Hwang
+  - name: Jin Woo Hwang
     url: https://scholar.google.com/citations?user=JQSj-loAAAAJ&hl=en
     affil: [1]
   - name: Ilseung Park
