@@ -44,11 +44,11 @@ redirect_from:
 <section class="resume__section" aria-labelledby="r-education">
   <h2 class="resume__heading" id="r-education">Education</h2>
   <div class="cv-item">
-    <div class="cv-item__head"><span class="cv-item__org">Carnegie Mellon University, Pittsburgh, PA</span><span class="cv-item__date">Aug 2025 – Present</span></div>
+    <div class="cv-item__head"><span class="cv-item__org">Carnegie Mellon University, Pittsburgh, PA</span><span class="cv-item__date">Aug 2025 – May 2027 (expected)</span></div>
     <p class="cv-item__role">M.S. in Mechanical Engineering (Research Track) · QPA 4.0/4.0</p>
   </div>
   <div class="cv-item">
-    <div class="cv-item__head"><span class="cv-item__org">Seoul National University, Seoul, Republic of Korea</span><span class="cv-item__date">Aug 2025</span></div>
+    <div class="cv-item__head"><span class="cv-item__org">Seoul National University, Seoul, Republic of Korea</span><span class="cv-item__date">Mar 2019 – Aug 2025</span></div>
     <p class="cv-item__role">B.S. in Electrical and Computer Engineering, Cum Laude · GPA 3.84/4.3</p>
   </div>
 </section>
@@ -56,19 +56,18 @@ redirect_from:
 <section class="resume__section" aria-labelledby="r-research">
   <h2 class="resume__heading" id="r-research">Research Experience</h2>
   <div class="cv-item">
-    <div class="cv-item__head"><span class="cv-item__org">MetaMobility Lab, Carnegie Mellon University · <span class="cv-item__title">Graduate Researcher</span></span><span class="cv-item__date">Aug 2025 – Present</span></div>
+    <div class="cv-item__head"><span class="cv-item__org">MetaMobility Lab, Carnegie Mellon University · <span class="cv-item__title">Graduate Researcher (Advisor: Prof. Inseung Kang)</span></span><span class="cv-item__date">Aug 2025 – Present</span></div>
     <ul class="resume-bullets">
-      <li>Designed a kinematics-based joint-moment estimator that transferred to 3 wearable platforms without fine-tuning (R² up to 0.85).</li>
-      <li>Aggregated fragmented open-source biomechanics datasets into one OpenSim-processed training set.</li>
-      <li>Reduced joint-moment RMSE by 17% by adding multi-joint kinematic context to IMU-based estimators.</li>
-      <li>Trained reinforcement-learning controllers in musculoskeletal simulation (Hyfydy/SCONE, MuJoCo Warp) for sim-to-real transfer.</li>
+      <li>Built a GPU musculoskeletal simulator in NVIDIA Warp with 8.7× the throughput of Hyfydy and more plausible biomechanics.</li>
+      <li>Trained RL locomotion controllers with physiologically plausible muscle activations, narrowing a sim-to-real gap.</li>
+      <li>Built wearable controllers that transfer across 3 devices by using joint kinematics as inputs (R² up to 0.85, no fine-tuning).</li>
     </ul>
   </div>
   <div class="cv-item">
-    <div class="cv-item__head"><span class="cv-item__org">Wearable Robotics Lab, Seoul National University · <span class="cv-item__title">Research Intern</span></span><span class="cv-item__date">Apr 2024 – Jul 2025</span></div>
+    <div class="cv-item__head"><span class="cv-item__org">Wearable Robotics Lab, Seoul National University · <span class="cv-item__title">Research Intern (Advisor: Prof. Jinsoo Kim)</span></span><span class="cv-item__date">Apr 2024 – Jul 2025</span></div>
     <ul class="resume-bullets">
-      <li>Developed the IMU stride-length pipeline for CMA-ES human-in-the-loop optimization with 10 Parkinson’s patients.</li>
-      <li>Supported a study in which personalized hip assistance increased stride length by 23% and eliminated freezing in 1 patient.</li>
+      <li>Ran a human-in-the-loop exoskeleton personalization study with 10 Parkinson’s patients to lengthen stride and prevent freezing.</li>
+      <li>Developed the foot-IMU gait pipeline that scored CMA-ES candidates during optimization and supported analysis during evaluation.</li>
     </ul>
   </div>
   <div class="cv-item">
@@ -80,25 +79,24 @@ redirect_from:
   <div class="cv-item">
     <div class="cv-item__head"><span class="cv-item__org">NXC Lab, Seoul National University · <span class="cv-item__title">Research Intern</span></span><span class="cv-item__date">Aug – Dec 2023</span></div>
     <ul class="resume-bullets">
-      <li>Compressed immersive 3D media for streaming by encoding scenes as sets of 2D RGB and RGB-D images.</li>
+      <li>Compressed immersive 3D media for network streaming by encoding scenes as sets of 2D RGB and RGB-D images.</li>
     </ul>
   </div>
 </section>
 
 <section class="resume__section" aria-labelledby="r-work">
-  <h2 class="resume__heading" id="r-work">Work Experience</h2>
+  <h2 class="resume__heading" id="r-work">Professional Experience</h2>
   <div class="cv-item">
     <div class="cv-item__head"><span class="cv-item__org">DALPHA · <span class="cv-item__title">Machine Learning Engineer</span></span><span class="cv-item__date">Feb – Aug 2024</span></div>
     <ul class="resume-bullets">
-      <li>Delivered 11 client contracts from 14+ proofs of concept in vision, audio, LLMs, and recommender systems.</li>
-      <li>Established machine-learning team practices at a seed-stage enterprise-AI startup.</li>
+      <li>Shipped B2B AI SaaS products in vision, audio, LLMs, and recommender systems; delivered 11 contracts from 14+ proofs of concept.</li>
     </ul>
   </div>
   <div class="cv-item">
     <div class="cv-item__head"><span class="cv-item__org">Deeping Source · <span class="cv-item__title">Computer Vision Research Engineer</span></span><span class="cv-item__date">Nov 2022 – Feb 2024</span></div>
     <ul class="resume-bullets">
-      <li>Built pedestrian tracking and analytics for anonymization, spatial-AI, and store-care products.</li>
-      <li>Authored 2 papers, including first-author WACV 2024, and co-invented a patent granted in Korea and the US.</li>
+      <li>Built pedestrian tracking and analytics for anonymization, spatial-AI, and store-care client solutions.</li>
+      <li>Authored 2 papers, including first-author WACV 2024, and co-invented a patent registered in Korea and the US.</li>
     </ul>
   </div>
   <div class="cv-item">
@@ -110,26 +108,19 @@ redirect_from:
 </section>
 
 <section class="resume__section" aria-labelledby="r-projects">
-  <h2 class="resume__heading" id="r-projects">Projects</h2>
-  <div class="cv-item">
-    <div class="cv-item__head"><span class="cv-item__org"><a href="{{ '/projects/ethereal/' | relative_url }}">Ethereal: Tactile 3D CAD Interface</a> · <span class="cv-item__title">CES 2025 Innovation Awards Honoree</span></span><span class="cv-item__date">Jan 2025</span></div>
-    <ul class="resume-bullets">
-      <li>Co-designed a 45×45 actuated pin-array interface synchronized with a digital-twin CAD model (2-person team).</li>
-    </ul>
-  </div>
-  <div class="cv-item">
-    <div class="cv-item__head"><span class="cv-item__org"><a href="{{ '/projects/aerial-righting/' | relative_url }}">Aerial-Righting Multi-Link Robot</a> · <span class="cv-item__title">CMU 24-775 course project</span></span><span class="cv-item__date">2025</span></div>
-    <ul class="resume-bullets">
-      <li>Evaluated spine and tail contributions to mid-air righting via MuJoCo simulation, RL control, and drop tests.</li>
-    </ul>
-  </div>
+  <h2 class="resume__heading" id="r-projects">Selected Projects</h2>
+  <ul class="resume-bullets">
+    <li><strong>Teleoperated Surgical Robot Arm (BILK)</strong>, Aug – Dec 2025: rebuilt the controller with latency monitoring and safety features.</li>
+    <li><strong><a href="{{ '/projects/ethereal/' | relative_url }}">Tactile Interface for 3D CAD</a></strong>, Jan 2025: co-designed a 45×45 pin-array CAD interface; CES 2025 Innovation Awards Honoree.</li>
+  </ul>
 </section>
 
 <section class="resume__section" aria-labelledby="r-pubs">
   <h2 class="resume__heading" id="r-pubs">Publications</h2>
   <ol class="resume-pubs">
-    <li><strong>J. Hwang</strong>, I. Park, C. Song, V. Phan, E. Halilaj, I. Kang. “A Unified Kinematic Representation Enables Reusable Biological Joint Moment Estimation.” <em>IEEE TBME</em>, under review, 2026.</li>
+    <li><strong>J. Hwang</strong>, I. Park, C. Song, V. Phan, E. Halilaj, I. Kang. “Kinematics Enable Device-Agnostic Biological Joint Moment Estimation.” <em>IEEE TBME</em>, under review, 2026.</li>
     <li>S. Kim, S. Noh, S. J. Yun, <strong>J. Hwang</strong>, et al. “Personalized Hip Assistance to Improve Gait Performance in Individuals with Parkinson’s Disease.” <em>JNER</em>, under review, 2026.</li>
+    <li><strong>J. Hwang</strong>, S. Kim, et al. “MeowMentum: A Multi-Strategy Aerial Self-Righting Robot for Evaluating the Contribution of an Actuated Tail Across Fall Conditions.” <em>ICRA</em>, under review, 2027.</li>
     <li>S. Kim, <strong>J. Hwang</strong>, et al. “Evaluation of Personalized Hip Assistance for Gait Improvement in Individuals with Parkinson’s Disease.” <em>ICNR</em>, accepted extended abstract, 2026.</li>
     <li><strong>J. Hwang</strong>, P. Benz, P. Kim. “Booster-SHOT: Boosting Stacked Homography Transformations for Multiview Pedestrian Detection with Attention.” <em>IEEE/CVF WACV</em>, 2024.</li>
     <li>J. Jeong, M. Cho, P. Benz, <strong>J. Hwang</strong>, et al. “Privacy Safe Representation Learning via Frequency Filtering Encoder.” <em>IJCAI-ECAI AISafety Workshop</em>, 2022.</li>
@@ -137,10 +128,11 @@ redirect_from:
 </section>
 
 <section class="resume__section" aria-labelledby="r-patents">
-  <h2 class="resume__heading" id="r-patents">Patents and Awards</h2>
+  <h2 class="resume__heading" id="r-patents">Patents, Awards, and Leadership</h2>
   <dl class="resume-skills resume-skills--short">
     <div><dt>Patents</dt><dd>Multi-view object detection with homography attention (<span class="nowrap">US 11,514,323; KR 10-2524234</span>) · Walking aid device (<span class="nowrap">KR 10-2107583</span>) · Window control system (<span class="nowrap">KR 10-2088983</span>) · Medical capsule (<span class="nowrap">KR 10-1839541</span>)</dd></div>
-    <div><dt>Awards</dt><dd>Kwanjeong Study Abroad Scholarship (2025–present) · Presidential Science Scholar, Korea Student Aid Foundation (2019–2025) · CES 2025 Innovation Awards Honoree</dd></div>
+    <div><dt>Awards</dt><dd>Kwanjeong Study Abroad Scholarship (2025–present) · Presidential Science Scholarship, Korea (2019–2025)</dd></div>
+    <div><dt>Leadership</dt><dd>Teaching Assistant, Biomechanics of Human Movement · President, CMU Korean Graduate Student Association (2026–present)</dd></div>
   </dl>
 </section>
 

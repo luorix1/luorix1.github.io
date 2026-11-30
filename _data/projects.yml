@@ -43,16 +43,16 @@
 - id: aerial-righting
   featured: true
   format: IDEC
-  title: "Spine–Tail Coordination for Aerial Righting in a Multi-Link Robot"
-  kind: "Course design project · 24-775"
-  year: 2025
+  title: "MeowMentum: A Cat-Inspired Aerial Self-Righting Robot"
+  kind: "Research · First author · ICRA (under review)"
+  year: 2026
   url: /projects/aerial-righting/
   thumbnail: /images/projects/aerial-righting/thumb.webp
-  objective: "Determine whether an active tail improves mid-air righting of a cat-inspired robot beyond what its two-degree-of-freedom spine achieves alone."
-  impact: "Robots that reorient while falling land on their feet, protecting hardware in search-and-rescue, legged locomotion, and exploration."
-  role: "Team member. I contributed to the MuJoCo simulation, the learning-based controller, and the drop-test evaluation."
-  result: "Spine alone rights the robot; tail added no significant gain"
-  skills: ["Biomechanics & simulation", "Machine learning", "Embedded systems & sensing"]
+  objective: "Determine whether adding an actuated tail to a robot with a two-degree-of-freedom spine improves mid-air self-righting, and under which fall conditions."
+  impact: "Robots that fall in unstructured environments risk damaging their hardware; landing feet-down lets them recover and keep working."
+  role: "First author (1st of 7). I developed the robot and its reinforcement-learning controllers, which were trained in MuJoCo and deployed on hardware zero-shot, and compared the tail and no-tail versions in drop tests."
+  result: "Tail raised the self-righting score by 0.157 (p = 0.0016)"
+  skills: ["Machine learning", "Biomechanics & simulation", "Embedded systems & sensing", "Experimental design & analysis"]
 
 - id: ethereal
   featured: true
@@ -99,6 +99,23 @@
   skills: ["Machine learning"]
 
 # ---- Additional projects (short cards, no full description) ----
+# thumbnail is optional; without one the card shows `icon` (Font Awesome name).
+
+- id: bilk
+  title: "Teleoperated Surgical Robot Arm (BILK)"
+  kind: "Medical robotics · Three-person team"
+  year: 2025
+  icon: user-doctor
+  objective: "Rebuilt the controller software and hardware for a teleoperated surgical robot arm and added latency monitoring and safety features."
+  skills: ["Embedded systems & sensing", "Software engineering"]
+
+- id: arm-rehab
+  title: "Arm Rehabilitation Robot"
+  kind: "Hardware · SNU Creative Design Fair"
+  year: 2019
+  icon: hand-holding-medical
+  objective: "Implemented stepper-motor control with potentiometers as angle sensors, plus recording and playback of prescribed motion patterns for rehabilitation."
+  skills: ["Embedded systems & sensing", "Wearable robotics & control"]
 
 - id: remote-proctor
   title: "Remote Proctoring System for COVID-era Exams"

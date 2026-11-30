@@ -13,7 +13,20 @@
 #   hidden (bool)    omit from the site without deleting the entry
 # For a complete publication list, point visitors to Google Scholar in _config.yml → author.googlescholar.
 
-- title: "A Unified Kinematic Representation Enables Reusable Biological Joint Moment Estimation"
+- title: "MeowMentum: A Multi-Strategy Aerial Self-Righting Robot for Evaluating the Contribution of an Actuated Tail Across Fall Conditions"
+  authors: "J. Hwang, S. Kim, C. Lee, I. Choi, K. Lee, A. Williamson, and V. Webster-Wood"
+  venue: "IEEE International Conference on Robotics and Automation (ICRA)"
+  venue_short: "ICRA"
+  thumbnail: "/images/projects/aerial-righting/thumb.webp"
+  year: 2027
+  type: conference
+  status: "Manuscript under review"
+  project_url: "/projects/aerial-righting/"
+  featured: true
+  abstract: |
+    Robots operating in unstructured environments may fall or overturn, and recovering an upright posture is critical for sustained operation. Inspired by the feline righting reflex, in which coordinated body and tail motions contribute to aerial reorientation, this work investigates the role of spine and tail actuation in aerial self-righting. We hypothesized that adding an actuated tail improves self-righting performance despite its added mass and mechanical complexity. To evaluate this hypothesis, we present MeowMentum, a 1.86 kg self-righting robot that combines a two-degree-of-freedom (2-DoF) actuated spine with a one-degree-of-freedom (1-DoF) actuated tail, using onboard sensing and closed-loop control. **Reinforcement learning-based controllers** were trained in a physics simulator and **deployed zero-shot** on the physical robot. MeowMentum achieved feet-down orientation within 1 m of free fall from a range of initial orientations. With active spine motion in both morphologies, we compared the matched tail and no-tail configurations across pitch and roll release conditions. **Adding tail actuation improved self-righting performance** overall and across roll releases, while its additional benefit across pitch releases was less clear. These results indicate that the contribution of tail actuation to self-righting depends on the initial release orientation.
+
+- title: "Kinematics Enable Device-Agnostic Biological Joint Moment Estimation"
   authors: "J. Hwang, I. Park, C. Song, V. Phan, E. Halilaj, and I. Kang"
   venue: "IEEE Transactions on Biomedical Engineering"
   venue_short: "IEEE TBME"
@@ -44,18 +57,6 @@
   abstract: |
     Parkinson’s disease commonly causes gait impairments such as reduced stride length, shuffling, festination, stooped posture, and freezing of gait. To address the limited effectiveness of conventional interventions, this study tested whether personalized hip assistance from a wearable robot could improve gait in individuals with PD. Using **human-in-the-loop optimization** for 10 participants, personalized assistance increased stride length by **23%**, improved cadence, stride-time variability, hip ROM, and foot-to-floor angle, reduced freezing in one participant, and largely preserved benefits under **dual-task** walking.
 
-- title: "Paper title (ICRA placeholder — update later)"
-  authors: "J. Hwang et al."
-  venue: "IEEE International Conference on Robotics and Automation (ICRA)"
-  venue_short: "ICRA"
-  year: 2026
-  type: conference
-  status: "Manuscript in preparation"
-  project_url: "/publications/icra-placeholder/"
-  featured: false
-  hidden: true
-  abstract: |
-    Manuscript in preparation. Abstract preview will be added once the submission is finalized.
 
 - title: "Evaluation of Personalized Hip Assistance for Gait Improvement in Individuals with Parkinson’s Disease"
   authors: "S. Kim, J. Hwang, S. Noh, S. J. Yun, Y. Kwon, H. G. Seo, K. Kim, and J. Kim"

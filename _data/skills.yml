@@ -8,15 +8,15 @@
 
 - name: "Biomechanics & simulation"
   icon: bone
-  tools: ["OpenSim", "MuJoCo / MuJoCo Warp", "Hyfydy / SCONE", "Motion capture", "IMU gait analysis"]
+  tools: ["OpenSim", "MuJoCo", "NVIDIA Warp (GPU simulation)", "Hyfydy / SCONE", "IMU gait analysis"]
 
 - name: "Machine learning"
   icon: brain
-  tools: ["Deep learning (TCN, CNN, attention)", "Reinforcement & imitation learning", "Computer vision"]
+  tools: ["Deep learning (TCN, CNN, attention)", "Reinforcement learning & sim-to-real", "Computer vision"]
 
 - name: "Embedded systems & sensing"
   icon: microchip
-  tools: ["NVIDIA Jetson", "CAN / I2C", "IMUs (Xsens)", "Microcontrollers & linear actuators"]
+  tools: ["NVIDIA Jetson, Raspberry Pi, Teensy", "CAN / I2C", "IMUs, encoders & motor control"]
 
 - name: "Experimental design & analysis"
   icon: chart-line

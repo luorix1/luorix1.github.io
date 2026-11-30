@@ -1926,6 +1926,16 @@ a.pub__thumb:hover {
   aspect-ratio: 16 / 9;
 }
 
+.project__placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 2.4rem;
+  color: var(--accent);
+  background: linear-gradient(135deg, var(--accent-soft), var(--bg-soft));
+}
+
 .project--compact .project__body {
   padding: 0.9rem 1rem 1.05rem;
   gap: 0.4rem;

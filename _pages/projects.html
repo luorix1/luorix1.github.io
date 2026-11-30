@@ -60,7 +60,11 @@ redirect_from:
     {% for p in others %}
     <article class="project project--compact" data-skills="|{{ p.skills | join: '|' | escape }}|">
       <div class="project__thumb">
+        {% if p.thumbnail %}
         <img class="project__img project__img--cover" src="{{ p.thumbnail | relative_url }}" alt="" loading="lazy" width="960" height="720">
+        {% else %}
+        <span class="project__placeholder" aria-hidden="true"><i class="fa-solid fa-{{ p.icon | default: 'gears' }}"></i></span>
+        {% endif %}
       </div>
       <div class="project__body">
         <p class="project__kind">{{ p.kind }}{% if p.year %} · {{ p.year }}{% endif %}</p>
