@@ -1,6 +1,6 @@
 ---
 layout: project-page
-title: "A Unified Kinematic Representation Enables Reusable Biological Joint Moment Estimation"
+title: "Kinematics Enable Device-Agnostic Biological Joint Moment Estimation"
 collection: publications
 category: manuscripts
 permalink: /publications/kinematics-joint-moments/

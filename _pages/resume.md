@@ -12,7 +12,7 @@ redirect_from:
 {% assign resume_path = site.author.resume | default: '/files/Hwang_Jinwoo_Resume.docx' %}
 
 <p class="lead">
-  A web-formatted version of my resume, excluding the leadership and activities section.
+  A web-formatted version of my resume. Earlier student activities are omitted; see the DOCX for the full list.
 </p>
 <div class="resume-actions">
   <a class="btn btn--primary" href="{{ resume_path | relative_url }}" download="Hwang_Jinwoo_Resume.docx"><i class="fa-solid fa-download" aria-hidden="true"></i>Download resume (DOCX)</a>
@@ -23,11 +23,11 @@ redirect_from:
   <h2 class="section__title">Education</h2>
   <ul class="cv-list">
     <li>
-      <span class="cv-list__when">Aug 2025 – Current</span>
+      <span class="cv-list__when">Aug 2025 – May 2027 (expected)</span>
       <span class="cv-list__what"><strong>Carnegie Mellon University</strong> — Pittsburgh, PA<br>M.S.M.E.-R, Mechanical Engineering | QPA: 4.0/4.0</span>
     </li>
     <li>
-      <span class="cv-list__when">Aug 2025</span>
+      <span class="cv-list__when">Mar 2019 – Aug 2025</span>
       <span class="cv-list__what"><strong>Seoul National University</strong> — Seoul, Republic of Korea<br>B.S., Electrical and Computer Engineering, Cum Laude | GPA: 3.84/4.3</span>
     </li>
     <li>
@@ -43,7 +43,7 @@ redirect_from:
     <li>
       <span class="cv-list__when">2026</span>
       <span class="cv-list__what">
-        <strong>A Unified Kinematic Representation Enables Reusable Biological Joint Moment Estimation</strong>
+        <strong>Kinematics Enable Device-Agnostic Biological Joint Moment Estimation</strong>
         <ul class="resume-bullets">
           <li>Manuscript under review at IEEE Transactions on Biomedical Engineering.</li>
           <li>Developed a kinematics-based framework for estimating biological joint moments across hip and knee exoskeletons and an IMU sensing system, reducing dependence on device-specific sensor configurations.</li>
@@ -57,6 +57,16 @@ redirect_from:
         <ul class="resume-bullets">
           <li>Manuscript under review at the Journal of NeuroEngineering and Rehabilitation.</li>
           <li>Demonstrated that personalized hip assistance increased stride length and improved multiple gait metrics in individuals with Parkinson’s disease, including eliminating freezing episodes in one participant.</li>
+        </ul>
+      </span>
+    </li>
+    <li>
+      <span class="cv-list__when">2027</span>
+      <span class="cv-list__what">
+        <strong><a href="{{ '/projects/aerial-righting/' | relative_url }}">MeowMentum: A Multi-Strategy Aerial Self-Righting Robot for Evaluating the Contribution of an Actuated Tail Across Fall Conditions</a></strong>
+        <ul class="resume-bullets">
+          <li>Manuscript under review at the IEEE International Conference on Robotics and Automation (ICRA).</li>
+          <li>Developed a cat-inspired robot with an actuated spine and tail that rights itself in mid-air using reinforcement learning controllers transferred zero-shot from simulation, and showed that adding the tail improved self-righting performance, especially for roll releases.</li>
         </ul>
       </span>
     </li>
@@ -95,11 +105,17 @@ redirect_from:
   <h2 class="section__title">Research Experience</h2>
   <ul class="cv-list">
     <li>
-      <span class="cv-list__when">Current</span>
+      <span class="cv-list__when">Aug 2025 – Present</span>
       <span class="cv-list__what">
-        <strong>MetaMobility Lab, Carnegie Mellon University</strong> · Graduate Researcher (MSME-R)
+        <strong>MetaMobility Lab, Carnegie Mellon University</strong> · Graduate Researcher (MSME-R), Advisor: Prof. Inseung Kang
         <ul class="resume-bullets">
-          <li>Explored joint kinematics as a device-agnostic intermediary input domain for data-driven controllers for wearables.</li>
+          <li>Developed a GPU-accelerated musculoskeletal simulator in NVIDIA Warp, achieving 8.7× higher throughput than Hyfydy while improving biomechanical plausibility.</li>
+          <li>Trained RL-based locomotion controllers that produce physiologically plausible muscle activations, addressing a key sim-to-real gap in existing work.</li>
+          <li>Built data-driven wearable controllers that are reusable across devices by using joint kinematics as inputs.</li>
+          <li>Worked on model-based joint moment estimation methods with implications for wearable device control.</li>
+        </ul>
+      </span>
+    </li>
           <li>Aggregated fragmented open-source biomechanics datasets to expand training data for developing open-source controllers.</li>
           <li>Developed controllers trained via reinforcement learning in simulation (Hyfydy+Scone, Mujoco Warp) via imitation learning, AMP, and bridging the sim-to-real gap for deployment onto real assistive devices.</li>
         </ul>
@@ -108,7 +124,7 @@ redirect_from:
     <li>
       <span class="cv-list__when">Apr 2024 – Jul 2025</span>
       <span class="cv-list__what">
-        <strong>Wearable Robotics Lab, Seoul National University</strong> · Research Intern
+        <strong>Wearable Robotics Lab, Seoul National University</strong> · Research Intern, Advisor: Prof. Jinsoo Kim
         <ul class="resume-bullets">
           <li>Conducted a human-in-the-loop exoskeleton personalization study for Parkinson’s disease patients aimed at improving spatiotemporal parameters such as stride length and preventing freezing of gait (FoG).</li>
           <li>Developed an IMU-based spatiotemporal parameter extraction pipeline for 1) CMA-ES via foot-mounted IMUs during optimization and 2) auxiliary analysis during evaluation.</li>
@@ -127,7 +143,7 @@ redirect_from:
     <li>
       <span class="cv-list__when">Aug – Dec 2023</span>
       <span class="cv-list__what">
-        <strong>NXC Lab, Seoul National University</strong> · Research Intern
+        <strong>NXC Lab, Seoul National University</strong> · Research Intern, Advisor: Prof. Kyunghan Lee
         <ul class="resume-bullets">
           <li>Studied efficient network-wide transmission of immersive 3D media using deep-learning-aided methods; encoded 3D scenes as sets of 2D RGB or RGB-D images for compression.</li>
         </ul>
@@ -174,6 +190,15 @@ redirect_from:
 <section class="section">
   <h2 class="section__title">Selected Projects</h2>
   <ul class="cv-list">
+    <li>
+      <span class="cv-list__when">Aug – Dec 2025</span>
+      <span class="cv-list__what">
+        <strong>Teleoperated Surgical Robot Arm (BILK)</strong>
+        <ul class="resume-bullets">
+          <li>Rebuilt the controller software and hardware for a teleoperated surgical robot arm and added latency monitoring and safety features (3-person team).</li>
+        </ul>
+      </span>
+    </li>
     <li>
       <span class="cv-list__when">Jan 2025</span>
       <span class="cv-list__what">
@@ -230,7 +255,7 @@ redirect_from:
       <span class="cv-list__what">
         <strong>Walking Aid Device</strong>
         <ul class="resume-bullets">
-          <li>Registration: KR 10-2107583. Designed a pressure-sensor, servomotor, and cloud-enabled walking aid for people with mobility issues; awarded a $400 prize.</li>
+          <li>Registration: KR 10-2107583. Designed a pressure-sensor, servomotor, and cloud-enabled walking aid for people with mobility issues; awarded a $400 prize at the Wearable Device/Service Competition.</li>
         </ul>
       </span>
     </li>
@@ -248,7 +273,7 @@ redirect_from:
       <span class="cv-list__what">
         <strong>Medical Capsule Design</strong>
         <ul class="resume-bullets">
-          <li>Registration: KR 10-1839541. Used gelatin and glycerin density differences to maintain vertical pill orientation and ease swallowing; awarded a Silver Prize.</li>
+          <li>Registration: KR 10-1839541. Used gelatin and glycerin density differences to maintain vertical pill orientation and ease swallowing; awarded a Silver Prize at the Korea Student Invention Exhibition.</li>
         </ul>
       </span>
     </li>
@@ -264,7 +289,7 @@ redirect_from:
     </li>
     <li>
       <span class="cv-list__when">Mar 2019 – Aug 2025</span>
-      <span class="cv-list__what">Presidential Science Scholar — Korea Student Aid Foundation</span>
+      <span class="cv-list__what">Presidential Science Scholar (awarded by the President of Korea) — Korea Student Aid Foundation</span>
     </li>
     <li>
       <span class="cv-list__when">Nov 2024</span>
@@ -273,4 +298,21 @@ redirect_from:
   </ul>
 </section>
 
-<p class="lead">Leadership &amp; Activities are intentionally omitted from this web version.</p>
+<section class="section">
+  <h2 class="section__title">Teaching &amp; Leadership</h2>
+  <ul class="cv-list">
+    <li>
+      <span class="cv-list__when">Sep 2026 – Present</span>
+      <span class="cv-list__what"><strong>Teaching Assistant</strong> — Biomechanics of Human Movement (instructor: Eni Halilaj), Carnegie Mellon University</span>
+    </li>
+    <li>
+      <span class="cv-list__when">May 2026 – Present</span>
+      <span class="cv-list__what">
+        <strong>President, CMU Korean Graduate Student Association (KGSA)</strong>
+        <ul class="resume-bullets">
+          <li>Organized campus tours and town hall meetings for the Korean graduate student body; oversaw funding and management of KGSA sports clubs.</li>
+        </ul>
+      </span>
+    </li>
+  </ul>
+</section>

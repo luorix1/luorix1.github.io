@@ -1,15 +1,15 @@
 # Optional catalog for project pages (not shown in the top nav).
 # Long-form pages live under _pages/ or _publications/.
 
-- title: "Evaluating Spine–Tail Coordination for Aerial Righting in a Multi-Link Robot"
-  year: 2025
-  description: "Spine–tail aerial righting with MuJoCo, learning-based control, and hardware tests."
+- title: "MeowMentum: A Multi-Strategy Aerial Self-Righting Robot"
+  year: 2026
+  description: "Cat-inspired robot with an actuated spine and tail; RL controllers trained in MuJoCo deployed zero-shot, and matched drop tests showing the tail improves self-righting (ICRA, under review)."
   url: "/projects/aerial-righting/"
   report_url: "https://drive.google.com/file/d/17U8vsB2_QIyJAHGgTMYTSeoXzvY_FC2b/view?usp=sharing"
   poster_url: "https://drive.google.com/file/d/1VESNB0DVD6kp11nX7SPKapXAHo_yUA91/view?usp=sharing"
   video_url: "https://youtu.be/zh_afIG5tD8?si=M9-uuBIkWfsQ_fZE"
 
-- title: "A Unified Kinematic Representation Enables Reusable Biological Joint Moment Estimation"
+- title: "Kinematics Enable Device-Agnostic Biological Joint Moment Estimation"
   year: 2026
   description: "Open-source-trained moment estimators deployed across hip exo, knee exo, and IMU kinematics without target-device fine-tuning."
   url: "/publications/kinematics-joint-moments/"
@@ -22,9 +22,3 @@
   url: "/publications/personalized-hip-assistance/"
   report_url: "https://assets-eu.researchsquare.com/files/rs-10612204/v1/0f628074-b2b2-48e3-a042-9d89179075de.pdf?c=1787562298"
   tags: ["parkinsons", "hip-assistance", "hilo"]
-
-- title: "Paper title (ICRA placeholder — update later)"
-  year: 2026
-  description: "Placeholder project page for an upcoming ICRA submission."
-  url: "/publications/icra-placeholder/"
-  tags: ["icra", "placeholder"]
