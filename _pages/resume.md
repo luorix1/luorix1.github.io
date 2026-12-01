@@ -116,11 +116,6 @@ redirect_from:
         </ul>
       </span>
     </li>
-          <li>Aggregated fragmented open-source biomechanics datasets to expand training data for developing open-source controllers.</li>
-          <li>Developed controllers trained via reinforcement learning in simulation (Hyfydy+Scone, Mujoco Warp) via imitation learning, AMP, and bridging the sim-to-real gap for deployment onto real assistive devices.</li>
-        </ul>
-      </span>
-    </li>
     <li>
       <span class="cv-list__when">Apr 2024 – Jul 2025</span>
       <span class="cv-list__what">
